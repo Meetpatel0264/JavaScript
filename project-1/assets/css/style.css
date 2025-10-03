@@ -1,60 +1,121 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Jost', sans-serif;
+    outline: none;
+}
+
 body {
-    display: flex;
-    justify-content: center;
-    align-items: center;
+    margin: 0;
     height: 100vh;
-    background-color: #111;
-    font-family: Arial, sans-serif;
-}
-
-.calculator {
-    max-width: 400px;
-    background: #222;
-    border-radius: 20px;
-    padding: 20px;
-    box-shadow: 0 0 20px #0ff;
-}
-
-.screen {
-    background-color: #000;
-    color: #0ff;
-    font-size: 2.5rem;
-    padding: 20px;
-    border-radius: 15px;
-    text-align: right;
-    margin-bottom: 20px;
-    box-shadow: 0 0 10px #0ff inset;
-    min-height: 60px;
-    word-break: break-all;
-}
-
-.cal-screen{
-    
-}
-
-.button {
-    flex: 1 1 20%;
-    margin: 10px;
-    padding: 20px;
-    font-size: 1.5rem;
-    border-radius: 12px;
-    border: none;
-    background-color: #222;
-    color: white;
-    cursor: pointer;
-    transition: all 0.2s ease;
-    box-shadow: 0 0 8px #0ff, 0 0 15px #0ff inset;
-}
-
-.button:hover {
-    box-shadow: 0 0 15px #0ff, 0 0 30px #0ff inset;
-}
-
-.button:active {
-    background-color: #333;
-}
-
-.button-row {
+    background-image: url(../img/pile-money-coin-calculator-credit-600nw-2248929313.webp);
     display: flex;
-    margin: 10px 0;
+    background-repeat: no-repeat;
+    background-position: center center; 
+    background-size: cover;
+}
+
+.calculator-modern {
+    background-color: #1f1f1f;
+    padding: 30px;
+    border-radius: 25px;
+    width: 360px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+}
+
+.calc-header h1 {
+    color: #fff;
+    letter-spacing: 1px;
+    text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.5);
+}
+
+.input-field {
+    border-radius: 12px;
+    padding: 15px;
+    font-size: 1.3rem;
+    border: none;
+    background: #2c2c2c;
+    color: #fff;
+}
+
+.input-field::placeholder {
+    color: #a0a0a0;
+}
+
+.btn-modern {
+    font-size: 1.3rem;
+    color: #fff;
+    border-radius: 15px;
+    height: 60px;
+    transition: 0.2s;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.btn-modern:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+.btn-sum {
+    background-color: #1abc9c;
+}
+
+.btn-minus {
+    background-color: #e74c3c;
+}
+
+.btn-multiply {
+    background-color: #3498db;
+}
+
+.btn-divide {
+    background-color: #f39c12;
+}
+
+.btn-sum:hover {
+  background-color: #16a085;
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.6);
+}
+
+.btn-minus:hover {
+  background-color: #c0392b; 
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.6);
+}
+
+.btn-multiply:hover {
+  background-color: #2980b9; 
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.6);
+}
+
+.btn-divide:hover {
+  background-color: #d35400; 
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.6);
+}
+
+.btn-clear {
+    background-color: #7f8c8d;
+    font-size: 1.2rem;
+    border-radius: 15px;
+    margin-top: 10px;
+    transition: all 0.2s linear;
+}
+
+.btn-clear:hover {
+    background-color: #95a5a6;
+    transform: translateY(-3px) scale(1.05);
+
+}
+
+
+input[type=number]::-webkit-outer-spin-button,
+input[type=number]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+input[type=number] {
+    -moz-appearance: textfield;
 }
