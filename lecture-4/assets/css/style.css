@@ -1,0 +1,10 @@
+.btn-danger{
+    color: red;
+    background-color: black;
+    transition: all 0.3s linear;
+}
+
+.btn-danger:hover{
+    color: black;
+    background-color: red;
+}
